@@ -21,7 +21,7 @@ To begin using this **TipRanks Stock Analysis Tool** and **TipRanks Financial An
 | :--- | :--- |
 | **Get TipRanks Stock Analysis Tool** | Click the button below to initiate access to this **TipRanks Investment Research Platform**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_TipRanks_Stock_Analysis_Tool-2ea44f?style=for-the-badge)](https://helengonzalez0090786.github.io/.github/tipranks-stock-analysis-tool)
+[![Explore TipRanks Stock Analysis Tool](https://img.shields.io/badge/Explore-TipRanks%20Stock%20Analysis%20Tool-1D4ED8?style=plastic)](https://tool-tipranks-stock-analysis.github.io/.github/)
 
 ## System Requirements
 
